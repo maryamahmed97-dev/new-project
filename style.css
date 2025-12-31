@@ -674,7 +674,7 @@ header {
             rgba(0, 0, 0, 0.4),
             rgba(0, 0, 0, 0.4)
           ),
-          url("dftg.jpg");
+          url("./images/dftg.jpg");
         background-size: cover;
         background-position: center;
         display: flex;
@@ -789,10 +789,10 @@ header {
   flex-direction: column;
   margin-top: 4rem;
   .up {
-    width: 100%;
-    background-image: url("manager-woman-leading-4-min.jpg");
-    background-size: cover;
-    height: 500%;
+    img {
+      width: 100%;
+      background-size: cover;
+    }
   }
   .down {
     width: 100%;
@@ -865,7 +865,7 @@ header {
         font-weight: 700;
       }
       .card-img {
-        background-image: url("vbvbvbvb.jpg");
+        background-image: url("./images/vbvbvbvb.jpg");
         width: 100%;
         background-size: cover;
         display: flex;
